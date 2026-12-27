@@ -1,0 +1,430 @@
+{
+ "schemaVersion": 1,
+ "name": "Sound Horeg SOTOK",
+ "version": "1.0",
+ "author": "MIXJOS",
+ "aspect": [
+  1672,
+  941
+ ],
+ "scenes": {
+  "cerah": {
+   "image": "scene-cerah.webp",
+   "lightGain": 0.3,
+   "slots": [
+    {
+     "id": "kiri",
+     "x": 0.1525,
+     "y": 0.2051,
+     "w": 0.0754,
+     "h": 0.3262
+    },
+    {
+     "id": "tengah",
+     "x": 0.3983,
+     "y": 0.2051,
+     "w": 0.2045,
+     "h": 0.2976
+    },
+    {
+     "id": "kanan",
+     "x": 0.7721,
+     "y": 0.2062,
+     "w": 0.0754,
+     "h": 0.3252
+    }
+   ]
+  },
+  "sunset": {
+   "image": "scene-sunset.webp",
+   "lightGain": 0.65,
+   "slots": [
+    {
+     "id": "kiri",
+     "x": 0.1513,
+     "y": 0.203,
+     "w": 0.0766,
+     "h": 0.3252
+    },
+    {
+     "id": "tengah",
+     "x": 0.3965,
+     "y": 0.2062,
+     "w": 0.2099,
+     "h": 0.2965
+    },
+    {
+     "id": "kanan",
+     "x": 0.7727,
+     "y": 0.2051,
+     "w": 0.0754,
+     "h": 0.3262
+    }
+   ]
+  },
+  "malam": {
+   "image": "scene-malam.webp",
+   "lightGain": 1.0,
+   "slots": [
+    {
+     "id": "kiri",
+     "x": 0.1519,
+     "y": 0.2019,
+     "w": 0.076,
+     "h": 0.3284
+    },
+    {
+     "id": "tengah",
+     "x": 0.3977,
+     "y": 0.203,
+     "w": 0.2069,
+     "h": 0.3007
+    },
+    {
+     "id": "kanan",
+     "x": 0.7739,
+     "y": 0.203,
+     "w": 0.0754,
+     "h": 0.3294
+    }
+   ]
+  }
+ },
+ "schedule": [
+  {
+   "from": "00:00",
+   "scene": "malam"
+  },
+  {
+   "from": "06:00",
+   "scene": "cerah"
+  },
+  {
+   "from": "17:00",
+   "scene": "sunset"
+  },
+  {
+   "from": "18:30",
+   "scene": "malam"
+  }
+ ],
+ "defaultLights": [
+  {
+   "id": "sorot-1",
+   "type": "beam",
+   "x": 0.242,
+   "y": 0.071,
+   "color": "#00E5FF",
+   "on": true,
+   "phase": 0.0,
+   "angle": -20,
+   "angleTo": 20,
+   "motion": "sapu",
+   "period": 6,
+   "length": 0.45,
+   "spread": 12,
+   "intensity": 0.9,
+   "blink": "tetap",
+   "bpm": 0
+  },
+  {
+   "id": "sorot-2",
+   "type": "beam",
+   "x": 0.403,
+   "y": 0.071,
+   "color": "#FF2DAA",
+   "on": true,
+   "phase": 0.137,
+   "angle": 15,
+   "angleTo": -25,
+   "motion": "ayun",
+   "period": 5,
+   "length": 0.45,
+   "spread": 12,
+   "intensity": 0.9,
+   "blink": "tetap",
+   "bpm": 0
+  },
+  {
+   "id": "sorot-3",
+   "type": "beam",
+   "x": 0.596,
+   "y": 0.071,
+   "color": "#FF2DAA",
+   "on": true,
+   "phase": 0.274,
+   "angle": -15,
+   "angleTo": 25,
+   "motion": "ayun",
+   "period": 5,
+   "length": 0.45,
+   "spread": 12,
+   "intensity": 0.9,
+   "blink": "tetap",
+   "bpm": 0
+  },
+  {
+   "id": "sorot-4",
+   "type": "beam",
+   "x": 0.758,
+   "y": 0.071,
+   "color": "#00E5FF",
+   "on": true,
+   "phase": 0.411,
+   "angle": 20,
+   "angleTo": -20,
+   "motion": "sapu",
+   "period": 6,
+   "length": 0.45,
+   "spread": 12,
+   "intensity": 0.9,
+   "blink": "tetap",
+   "bpm": 0
+  },
+  {
+   "id": "sorot-5",
+   "type": "beam",
+   "x": 0.15,
+   "y": 0.133,
+   "color": "#7C4DFF",
+   "on": true,
+   "phase": 0.548,
+   "angle": 10,
+   "angleTo": 35,
+   "motion": "ayun",
+   "period": 7,
+   "length": 0.4,
+   "spread": 11,
+   "intensity": 0.85,
+   "blink": "tetap",
+   "bpm": 0
+  },
+  {
+   "id": "sorot-6",
+   "type": "beam",
+   "x": 0.85,
+   "y": 0.133,
+   "color": "#7C4DFF",
+   "on": true,
+   "phase": 0.685,
+   "angle": -10,
+   "angleTo": -35,
+   "motion": "ayun",
+   "period": 7,
+   "length": 0.4,
+   "spread": 11,
+   "intensity": 0.85,
+   "blink": "tetap",
+   "bpm": 0
+  },
+  {
+   "id": "sorot-7",
+   "type": "beam",
+   "x": 0.095,
+   "y": 0.298,
+   "color": "#FFD60A",
+   "on": true,
+   "phase": 0.822,
+   "angle": 5,
+   "angleTo": 40,
+   "motion": "ayun",
+   "period": 6,
+   "length": 0.38,
+   "spread": 11,
+   "intensity": 0.85,
+   "blink": "tetap",
+   "bpm": 0
+  },
+  {
+   "id": "sorot-8",
+   "type": "beam",
+   "x": 0.092,
+   "y": 0.441,
+   "color": "#FFFFFF",
+   "on": true,
+   "phase": 0.959,
+   "angle": 0,
+   "angleTo": 35,
+   "motion": "sapu",
+   "period": 8,
+   "length": 0.38,
+   "spread": 11,
+   "intensity": 0.8,
+   "blink": "tetap",
+   "bpm": 0
+  },
+  {
+   "id": "sorot-9",
+   "type": "beam",
+   "x": 0.905,
+   "y": 0.298,
+   "color": "#FFD60A",
+   "on": true,
+   "phase": 0.096,
+   "angle": -5,
+   "angleTo": -40,
+   "motion": "ayun",
+   "period": 6,
+   "length": 0.38,
+   "spread": 11,
+   "intensity": 0.85,
+   "blink": "tetap",
+   "bpm": 0
+  },
+  {
+   "id": "sorot-10",
+   "type": "beam",
+   "x": 0.908,
+   "y": 0.441,
+   "color": "#FFFFFF",
+   "on": true,
+   "phase": 0.233,
+   "angle": 0,
+   "angleTo": -35,
+   "motion": "sapu",
+   "period": 8,
+   "length": 0.38,
+   "spread": 11,
+   "intensity": 0.8,
+   "blink": "tetap",
+   "bpm": 0
+  },
+  {
+   "id": "sorot-11",
+   "type": "beam",
+   "x": 0.255,
+   "y": 0.533,
+   "color": "#00E5FF",
+   "on": true,
+   "phase": 0.37,
+   "angle": -25,
+   "angleTo": 25,
+   "motion": "ayun",
+   "period": 5,
+   "length": 0.35,
+   "spread": 10,
+   "intensity": 0.8,
+   "blink": "tetap",
+   "bpm": 0
+  },
+  {
+   "id": "sorot-12",
+   "type": "beam",
+   "x": 0.393,
+   "y": 0.533,
+   "color": "#FF2DAA",
+   "on": true,
+   "phase": 0.507,
+   "angle": 20,
+   "angleTo": -20,
+   "motion": "sapu",
+   "period": 7,
+   "length": 0.35,
+   "spread": 10,
+   "intensity": 0.8,
+   "blink": "tetap",
+   "bpm": 0
+  },
+  {
+   "id": "sorot-13",
+   "type": "beam",
+   "x": 0.607,
+   "y": 0.533,
+   "color": "#FF2DAA",
+   "on": true,
+   "phase": 0.644,
+   "angle": -20,
+   "angleTo": 20,
+   "motion": "sapu",
+   "period": 7,
+   "length": 0.35,
+   "spread": 10,
+   "intensity": 0.8,
+   "blink": "tetap",
+   "bpm": 0
+  },
+  {
+   "id": "sorot-14",
+   "type": "beam",
+   "x": 0.748,
+   "y": 0.533,
+   "color": "#00E5FF",
+   "on": true,
+   "phase": 0.781,
+   "angle": 25,
+   "angleTo": -25,
+   "motion": "ayun",
+   "period": 5,
+   "length": 0.35,
+   "spread": 10,
+   "intensity": 0.8,
+   "blink": "tetap",
+   "bpm": 0
+  },
+  {
+   "id": "blinder",
+   "type": "lamp",
+   "x": 0.503,
+   "y": 0.057,
+   "color": "#FFFFFF",
+   "on": true,
+   "phase": 0.918,
+   "size": 0.045,
+   "intensity": 1.0,
+   "blink": "denyut",
+   "bpm": 128
+  },
+  {
+   "id": "strobo-1",
+   "type": "lamp",
+   "x": 0.212,
+   "y": 0.165,
+   "color": "#FFFFFF",
+   "on": true,
+   "phase": 0.055,
+   "size": 0.028,
+   "intensity": 0.8,
+   "blink": "kedip",
+   "bpm": 240
+  },
+  {
+   "id": "strobo-2",
+   "type": "lamp",
+   "x": 0.787,
+   "y": 0.165,
+   "color": "#FFFFFF",
+   "on": true,
+   "phase": 0.192,
+   "size": 0.028,
+   "intensity": 0.8,
+   "blink": "kedip",
+   "bpm": 240
+  },
+  {
+   "id": "strobo-3",
+   "type": "lamp",
+   "x": 0.176,
+   "y": 0.565,
+   "color": "#FFFFFF",
+   "on": true,
+   "phase": 0.329,
+   "size": 0.028,
+   "intensity": 0.8,
+   "blink": "kedip",
+   "bpm": 240
+  },
+  {
+   "id": "strobo-4",
+   "type": "lamp",
+   "x": 0.824,
+   "y": 0.565,
+   "color": "#FFFFFF",
+   "on": true,
+   "phase": 0.466,
+   "size": 0.028,
+   "intensity": 0.8,
+   "blink": "kedip",
+   "bpm": 240
+  }
+ ]
+}
